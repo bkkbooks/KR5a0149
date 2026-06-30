@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR5a0149/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 無量度人上品妙經旁通圖
+  edition:
+    short: krp
+  base_edition: HFL
+  date: '2015-08-28 23:39:11.245775'
+  source:
+    repository: kanripo
+    path: KR5a0149/KR5a0149_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:7f1acad252b1cdc9cc0aed916d72b08b458fbe7694878af7e9514cc0c17b11b7

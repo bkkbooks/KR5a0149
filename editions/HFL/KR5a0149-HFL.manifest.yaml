@@ -1,0 +1,53 @@
+canonical_identifier: bkk:krp/KR5a0149/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0149/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 無量度人上品妙經旁通圖
+  date: '2015-08-28 23:39:11.245775'
+  source:
+    repository: kanripo
+    path: KR5a0149
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0149_000-HFL.yaml, hash: 'sha256:806c93983832687a1725618bcb3169f26230bcb2cc6ac170df040ab6a66d7460'}
+  - {seq: 1, filename: KR5a0149_001-HFL.yaml, hash: 'sha256:2e1d8f6ef0eb4a7d3520b6d767008e0f0867b312cbc49e5c52ec2d7c06fc636b'}
+  - {seq: 2, filename: KR5a0149_002-HFL.yaml, hash: 'sha256:8ee8216a77b33b83b6040c081ab0cba9f062850bfcbbc86fdfc514855e9d0ad3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5a0149_001-HFL.markers.yaml, hash: 'sha256:792616974435fa1dc19f2b6cdcb276703b5e13872df2f5acb5f438df8afbf76e'}
+  - {seq: 2, role: markers, filename: assets/KR5a0149_002-HFL.markers.yaml, hash: 'sha256:13616473d1c04a137d53ae65fbccfca1307c6a7c3063f95888cbbe00f6e9653a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5a0149_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 2654
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5a0149_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 2152
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:b55e4d0233dc35c7b07662fcb2a281cd2903b77b5a777e28ff133bd3ca67e3f8

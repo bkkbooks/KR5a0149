@@ -1,0 +1,65 @@
+canonical_identifier: bkk:krp/KR5a0149/v1
+canonical_location: https://kanripo.org/bkk/KR5a0149/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 無量度人上品妙經旁通圖
+  identifiers:
+    alt_id:
+    - DZ0148
+  date: '2015-08-28 23:39:11.245775'
+  source:
+    repository: kanripo
+    path: KR5a0149
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0149_000.yaml, hash: 'sha256:7f1acad252b1cdc9cc0aed916d72b08b458fbe7694878af7e9514cc0c17b11b7'}
+  - {seq: 1, filename: KR5a0149_001.yaml, hash: 'sha256:42c704ac6eb6a580bcd97a560512708da0cc8f7b46260592a664d8dbb95477b0'}
+  - {seq: 2, filename: KR5a0149_002.yaml, hash: 'sha256:5ee5769e2ac3f95eee7528c4e5865a039030c4b0f2a2b0bc679148f6a39dad07'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5a0149_001.markers.yaml, hash: 'sha256:028c682d673fc71971a4fb0149ecd2d67367932aacad6426e19edcb27c7e57dd'}
+  - {seq: 2, role: markers, filename: assets/KR5a0149_002.markers.yaml, hash: 'sha256:38b57a46f2ef57e0968151ecccf3630ce1447ccb318c173a54a6a3750b592b72'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5a0149_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 2654
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5a0149_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 2152
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:b18b8ba04fc72eeb7fe0215f33b213db00f8757796fc8c5992d5ac707cd32782
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
