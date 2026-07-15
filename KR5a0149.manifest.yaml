@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR5a0149/v1
 canonical_location: https://kanripo.org/bkk/KR5a0149/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 無量度人上品妙經旁通圖
   identifiers:
@@ -33,11 +33,11 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR5a0149_000.yaml, hash: 'sha256:7f1acad252b1cdc9cc0aed916d72b08b458fbe7694878af7e9514cc0c17b11b7'}
-  - {seq: 1, filename: KR5a0149_001.yaml, hash: 'sha256:252de2bc20cd3ed4856b90c9d22952ef9819db804eaf7a2b8044769f6926b686'}
-  - {seq: 2, filename: KR5a0149_002.yaml, hash: 'sha256:761d9aaa05d4859b0170bcd6a500c43393e2338a17b901e36fb5f312135c776a'}
+  - {seq: 1, filename: KR5a0149_001.yaml, hash: 'sha256:6be19a563c333fbc3dc1f365d67a62de374b2fe11a765acb89ed0531fdfcb2c5'}
+  - {seq: 2, filename: KR5a0149_002.yaml, hash: 'sha256:d6cc77a1d87d801aac9c7e5561dde51c724e604c979b368c2cfb7732a7e57811'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR5a0149_001.markers.yaml, hash: 'sha256:ef76c8a0f415b6e51c9a204a8f371db2c495208c63f4caf374e5a08839ada10e'}
-  - {seq: 2, role: markers, filename: assets/KR5a0149_002.markers.yaml, hash: 'sha256:8bb832ba439336bd8e288fbfda8bb13335fa5f57f77f1a6674e598d0a7854784'}
+  - {seq: 1, role: markers, filename: assets/KR5a0149_001.markers.yaml, hash: 'sha256:af43f736f19ea9fb94dae11f97bdfbb37a4c224faf2b1c6187b75cc96c245b05'}
+  - {seq: 2, role: markers, filename: assets/KR5a0149_002.markers.yaml, hash: 'sha256:ec57ffb4b6c4b076f5c3c6dfef6542fa38994205c5592f4a152ff478302a29df'}
 table_of_contents:
 - ref:
     seq: 1
@@ -59,4 +59,7 @@ table_of_contents:
   label: juan 002
   type: section
   level: 1
-hash: sha256:00f57e73d0a34b5f29543ca138b5b5420a82f418aeab96cb41e165d49c70fc12
+hash: sha256:54952e858b64897bb9cd6730f5dab1c78440edeefd11880c1d317596bda5edea
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
